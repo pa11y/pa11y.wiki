@@ -1,3 +1,4 @@
+Below is a full list of all of the rules which pa11y uses in testing. These can be used in a config file to ignore certain rules. In places, the name of an element or variable part of the rule is wrapped in brackets. You'll need to replace these in your config file to ignore them properly.
 
 Section508
 ----------
