@@ -1,1 +1,0 @@
-[BENİM FOOTERIM]https://github.com/busrakckugurlu/lcd-kodlar
